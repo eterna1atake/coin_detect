@@ -37,9 +37,39 @@ cnn_dl/
 
 ---
 
+## ⚙️ การติดตั้งและเตรียม Environment (Installation)
+
+เพื่อให้ผู้ที่นำโปรเจกต์นี้ไปใช้งานต่อสามารถรันโค้ดได้ แนะนำให้สร้าง Virtual Environment และติดตั้งไลบรารีทั้งหมดผ่านไฟล์ `requirements.txt` ดังนี้:
+
+**1. Clone โปรเจกต์ลงมาที่เครื่อง**
+```bash
+git clone https://github.com/eterna1atake/coin_detect.git
+cd coin_detect
+```
+
+**2. สร้าง Virtual Environment (แนะนำให้ทำ)**
+```bash
+# สำหรับ Mac/Linux
+python3 -m venv venv
+source venv/bin/activate
+
+# สำหรับ Windows
+python -m venv venv
+venv\Scripts\activate
+```
+
+**3. ติดตั้งไลบรารีที่จำเป็น**
+```bash
+pip install -r requirements.txt
+```
+
+*(หมายเหตุ: หากคุณใช้เครื่อง Mac ที่เป็นชิป Apple Silicon (M1/M2/M3) PyTorch จะรองรับการใช้ MPS (GPU ของ Mac) โดยอัตโนมัติเมื่อติดตั้งผ่าน pip)*
+
+---
+
 ## ▶️ วิธีการรันโปรแกรม (How to run)
 
-ต้องตรวจสอบให้แน่ใจว่าติดตั้งไลบรารีที่จำเป็นใน Environment ของคุณเรียบร้อยแล้ว (เช่น `ultralytics`, `torch`, `opencv-python`) จากนั้นเปิด Terminal ไปที่โฟลเดอร์โปรเจกต์ `cnn_dl` และรันคำสั่งต่างๆ ได้ดังนี้:
+หลังจากติดตั้ง Environment ตามขั้นตอนด้านบนเรียบร้อยแล้ว สามารถรันคำสั่งต่างๆ ได้ดังนี้:
 
 **1. เริ่มเทรนโมเดลใหม่ (Train Model)**
 ```bash
