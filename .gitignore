@@ -1,0 +1,16 @@
+# Dataset folder (ประกอบด้วยรูปภาพจำนวนมาก ไม่ควรอัพขึ้น Git)
+dataset/
+
+# โฟลเดอร์ที่เก็บผลลัพธ์จากการ Train หรือ Predict (อาจจะมีรูปภาพเยอะเช่นกัน)
+runs/
+
+# ไฟล์ Pre-trained Model (หนัก และสามารถให้โค้ดโหลดเองทีหลังได้)
+yolo11n.pt
+
+# ไฟล์ระบบของ Mac
+.DS_Store
+
+# แคชของ Python
+__pycache__/
+*.pyc
+*.pyo
